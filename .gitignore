@@ -1,0 +1,7 @@
+.dub/
+*.o
+*.a
+/plainscore
+/plainscore-test-library
+__test__*__
+dub.selections.json

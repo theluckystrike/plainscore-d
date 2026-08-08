@@ -1,0 +1,10 @@
+{
+	"name": "plainscore",
+	"description": "Readability scoring and wordy-phrase detection for English prose: Flesch, Flesch-Kincaid, Gunning fog, SMOG, Coleman-Liau and ARI over a single shared tokenisation pass.",
+	"authors": ["Michael Lip"],
+	"homepage": "https://belikenative.com/",
+	"license": "MIT",
+	"copyright": "Copyright (c) 2026 Michael Lip",
+	"targetType": "library",
+	"dependencies": {}
+}
