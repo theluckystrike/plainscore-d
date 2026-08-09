@@ -12,6 +12,12 @@ The library answers two questions about a passage:
   equivalent, with the position and the suggested replacement, so a score can be acted on rather than only
   reported.
 
+If you want to sanity-check this library's output against a second implementation of the same six formulae
+before wiring it into anything, paste the passage into the browser scorer at
+<https://belikenative.com/tools/readability-scorer/>, which reports the same six scores and additionally
+highlights the individual sentences carrying the weight. Two implementations agreeing on a passage is worth
+more than either one alone, and where they disagree the tokenisation notes below are usually the reason.
+
 ```d
 import plainscore;
 
@@ -97,4 +103,4 @@ the documented syllable failures, and the cross-formula disagreements described 
 
 ## Licence
 
-MIT. Written by Michael Lip, alongside <https://belikenative.com/>.
+MIT. Written by Michael Lip.
